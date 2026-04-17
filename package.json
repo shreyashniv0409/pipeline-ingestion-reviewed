@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "type": "module",
   "files": [
-	"./src/"
-  ]
+    "./src/"
+  ],
   "scripts": {
     "start": "node ./src/mqtt_subscriber.js"
   },
